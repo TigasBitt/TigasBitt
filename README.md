@@ -9,9 +9,9 @@
 </p>
 
 
-<p align="center">
+<h3 align="center">
 SWEE @ UnB and DE @ GovHub <br>
-</p>
+</h3>
 
 <p align="center">
   <img src="assets/asta-aura.gif" width="400" />
